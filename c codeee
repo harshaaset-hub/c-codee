@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int a = 10;
+    float b=5.5;
+    char c='A';
+    const int PI =3;
+    printf("te %d stttt %.2f helloooooooo %c %d,a,b,c,PI");
+    return 0;
+}
+
+
+
+
+output 
+te -231675000 stttt 0.00 helloooooooo � 4210144,a,b,c,PI
+
+=== Code Execution Successful ===
